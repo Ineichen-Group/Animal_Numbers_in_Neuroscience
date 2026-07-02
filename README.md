@@ -55,7 +55,3 @@ The notebook generates:
 - publication-level animal number summaries in data/publication_level_animal_numbers.csv
 - figures in the figures/ directory
 - related intermediate tables and metadata derived from the extraction and normalization steps
-
-## License
-
-This repository is provided for research and reproducibility purposes. Please refer to any original dataset or upstream resource licenses where applicable.
