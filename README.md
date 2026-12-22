@@ -12,7 +12,7 @@ pipeline are also publicly available to facilitate independent reuse.
 
 ## Data availability
 
-The following folders must be downloaded from [[Zenodo](https://zenodo.org/records/19390481)](https://zenodo.org/records/25532017)
+The following folders must be downloaded from [Zenodo full data](https://zenodo.org/records/22644635)
 before running the analysis workflow:
 
 - `03_IE_ner/`
@@ -25,7 +25,7 @@ the analyses presented in this repository.
 ## Model availability and reuse
 
 The fine-tuned BioLinkBERT model for animal number extraction is available
-on [Zenodo](INSERT_ZENODO_LINK).
+on [Zenodo model](https://zenodo.org/records/25532017). 
 
 The model identifies mentions of animal numbers in scientific publications
 using named entity recognition (NER). A subsequent post-processing pipeline
